@@ -96,9 +96,10 @@ sort (WALK ORDER by default). Each row shows, left to right:
   the name means the dog is on an **adoption hold** — the dog's page shows
   **Adoption hold** too.
 - **W1 · W2 · PG** — the time each activity was logged, or a check once done.
-- **⋮** — a kebab menu, shown if you're flagged as a **trainer** and/or
-  **playgroup lead** (set by an admin), or if your account role is
-  **admin**. Tap it for **Reserve for Training** /
+- **⋮** — a kebab menu, shown when you can change a dog's reservations: an
+  admin has given you permission for **Training Reservations** and/or
+  **Playgroup Reservations**, or your role is **Trainer** (training only) or
+  **Admin** (both). Tap it for **Reserve for Training** /
   **Unreserve for Training** and/or **Reserve for Playgroup** / **Unreserve
   for Playgroup** — toggles the dog's reservation right from the roster, no
   confirm needed. See [Reservations](#reservations) for how a reservation
@@ -369,8 +370,8 @@ hand — it can take up to **~10 seconds** to show up here.
 
 ### Managing playgroup reservations
 
-If you're flagged as a **playgroup lead** (set by an admin) or your account
-role is **admin**, you get one extra tool:
+If an admin has given you permission for **Playgroup Reservations**, or your
+account role is **admin**, you get one extra tool:
 
 - **Bulk Reserve** — a header icon that puts every row into a checkbox select
   mode, pre-checked for dogs already reserved. Check or uncheck any dogs, then
