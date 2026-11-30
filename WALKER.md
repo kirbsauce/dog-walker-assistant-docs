@@ -34,9 +34,26 @@ A tour of the app for shelter walkers.
 
 DWA uses your Google account. Tap **Sign in with Google** on the launch screen
 and pick your address. If you're new, you'll land on a request-access form —
-fill it in and an admin will be notified. Once an admin approves you, you'll get
-a welcome email, and your next Google sign-in will let you straight in. If
-sign-in keeps failing, message an admin.
+fill it in and an admin will be notified.
+
+One field on that form is worth a moment: **Role** decides what you'll be able
+to do once you're in.
+
+- **Walker** — the default, and the right choice for walking dogs. Log walks
+  and playgroup, and log [behavior modification](#behavior-modification)
+  sessions.
+- **Enrichment** — for the behavior modification team. Log BMOD sessions, but
+  not walks or playgroup.
+- **Guest** — look, don't log. The roster and dog pages read normally; the
+  buttons that record anything are greyed out.
+
+Pick the wrong one and it isn't permanent — an admin can change your role
+later.
+
+Once an admin approves you, you'll get a welcome email naming the role you were
+approved with, and your next Google sign-in will let you straight in. An admin
+sets your color grade at the same time. If sign-in keeps failing, message an
+admin.
 
 ## Add to your home screen
 
