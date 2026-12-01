@@ -42,8 +42,8 @@ to do once you're in.
 - **Walker** — the default, and the right choice for walking dogs. Log walks
   and playgroup, and log [behavior modification](#behavior-modification)
   sessions.
-- **Enrichment** — for the behavior modification team. Log BMOD sessions, but
-  not walks or playgroup.
+- **Enrichment** — for the enrichment team. Log BMOD sessions, but not walks
+  or playgroup.
 - **Guest** — look, don't log. The roster and dog pages read normally; the
   buttons that record anything are greyed out.
 
