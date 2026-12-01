@@ -28,6 +28,7 @@ on:
 
 permissions:
   contents: read
+  actions: read        # read this workflow's own run history (see Scan window)
 
 concurrency:
   group: doc-drift
@@ -68,6 +69,45 @@ jobs:
             --description "Possible doc staleness from app/backend changes" \
             --force
 
+      # Scan window: start where the last SUCCESSFUL run started, not a fixed
+      # 24 hours. A failed night used to be skipped forever — the next run
+      # still looked back only 24h, so whatever landed while the scan was
+      # broken was never examined. That happened: the token was revoked on
+      # 2026-10-25 and three nights failed, and the WALK ORDER 2 default
+      # change fell into the gap unnoticed.
+      #
+      # github.token rather than DOCS_BOT_TOKEN: this reads Actions history,
+      # which that PAT isn't scoped for, and the job already has actions:read.
+      #
+      # Floors at 14 days so a long outage can't hand the scan a window it
+      # chokes on, and falls back to 24h if there's no successful run to find
+      # (first run, or history aged out).
+      - name: Work out the scan window
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          last=$(gh run list \
+            --repo "$GITHUB_REPOSITORY" \
+            --workflow doc-drift.yml \
+            --status success \
+            --limit 1 \
+            --json createdAt \
+            --jq '.[0].createdAt // empty')
+          floor=$(date -u -d '14 days ago' +%Y-%m-%dT%H:%M:%SZ)
+          if [ -z "$last" ]; then
+            since=$(date -u -d '24 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+            echo "No previous successful run found — falling back to 24 hours."
+          else
+            since="$last"
+            echo "Last successful run started $last."
+          fi
+          if [ "$since" \< "$floor" ]; then
+            since="$floor"
+            echo "Window floored at 14 days."
+          fi
+          echo "Scanning commits since $since"
+          echo "DRIFT_SINCE=$since" >> "$GITHUB_ENV"
+
       # Hardcoded, unlike the app and backend repos, which read
       # `engines.node` from their package.json — this repo is a Jekyll site
       # and has no package.json to single-source from. Node is here only to
@@ -82,6 +122,9 @@ jobs:
       - name: Install Claude Code
         run: npm install -g @anthropic-ai/claude-code
 
+      # DRIFT_SINCE reaches the prompt through GITHUB_ENV, set by the step
+      # above — the prompt tells Claude to use it in its own git log calls,
+      # and the shells it spawns inherit it.
       - name: Scan for doc drift and file issues
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
