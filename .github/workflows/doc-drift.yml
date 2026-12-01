@@ -1,9 +1,11 @@
 name: Doc drift scan
 
-# Nightly watchdog: looks at the last 24h of changes in the app + backend repos,
-# compares them against the docs in this repo, and files a GitHub issue (labeled
+# Daily watchdog: looks at recent changes in the app + backend repos, compares
+# them against the docs in this repo, and files a GitHub issue (labeled
 # `doc-drift`) for each user-facing change the docs don't yet reflect. Issues
 # only — it never edits docs or pushes commits.
+#
+# The window is not a fixed 24 hours — see "Work out the scan window" below.
 #
 # Required repo secrets (Settings → Secrets and variables → Actions):
 #   CLAUDE_CODE_OAUTH_TOKEN — long-lived Claude Code token from `claude setup-token`
@@ -23,7 +25,15 @@ name: Doc drift scan
 
 on:
   schedule:
-    - cron: '0 9 * * *'      # 09:00 UTC nightly (~01:00–02:00 PT)
+    # 09:00 UTC asks for roughly 01:00 PT, but GitHub runs scheduled workflows
+    # on a best-effort queue and this one lands hours late as a matter of
+    # course: across 2026-11-21 to 11-30 every run fired between 16:27 and
+    # 21:44 UTC, i.e. 7½ to 12¾ hours behind the cron. Treat the time as "once
+    # a day, whenever GitHub gets to it", not as an appointment — and don't
+    # chase a run that hasn't fired yet, it's normal. Consecutive runs can sit
+    # more than 24h apart for the same reason, which is the other half of why
+    # the scan window is computed rather than fixed.
+    - cron: '0 9 * * *'
   workflow_dispatch: {}
 
 permissions:
