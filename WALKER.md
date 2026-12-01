@@ -48,7 +48,10 @@ to do once you're in.
   buttons that record anything are greyed out.
 
 Pick the wrong one and it isn't permanent — an admin can change your role
-later.
+later. Two further roles, **Trainer** and **Admin**, are assigned by an admin
+rather than requested, so they aren't on the list. Trainers also get a
+**Pending Walkers** page in the nav menu, where walker registrations waiting
+for approval can be let in.
 
 Once an admin approves you, you'll get a welcome email naming the role you were
 approved with, and your next Google sign-in will let you straight in. An admin
