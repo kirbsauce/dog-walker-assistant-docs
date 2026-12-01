@@ -194,18 +194,18 @@ Further down, a **NOTES** section holds the dog's ongoing care and behavior
 notes — anything worth knowing before you walk it. Words in ALL CAPS (like
 **DROP DIVIDERS** or **NO CATS**) are highlighted in red so warnings jump out.
 
-### Playgroup notes
-
-Dogs with playgroup notes get a collapsed **PLAYGROUP NOTES** section below
-**NOTES** — tap the title to open it. Inside is the dog's **Playstyle** and its
-dated playgroup notes.
-
 ### Medical notes
 
-Dogs with a standing medical note get a collapsed **MEDICAL NOTES** section —
-tap the title to open it. Entries are dated and shown exactly as written, the
-same as **NOTES**. A dog with nothing recorded has no section at all, so an
-absent one means nothing to report rather than nothing checked.
+Dogs with a standing medical note get a collapsed **MEDICAL NOTES** section
+below **NOTES** — tap the title to open it. Entries are dated and shown exactly
+as written, the same as **NOTES**. A dog with nothing recorded has no section
+at all, so an absent one means nothing to report rather than nothing checked.
+
+### Playgroup notes
+
+Dogs with playgroup notes get a collapsed **PLAYGROUP NOTES** section further
+down — tap the title to open it. Inside is the dog's **Playstyle** and its
+dated playgroup notes.
 
 ### Tools
 
