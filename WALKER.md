@@ -53,10 +53,10 @@ rather than requested, so they aren't on the list. Trainers also get a
 **Pending Walkers** page in the nav menu, where walker registrations waiting
 for approval can be let in.
 
-Once you're approved — by an admin, or by a trainer if you asked for Walker —
-you'll get a welcome email naming the role you were approved with, and your
-next Google sign-in will let you straight in. Your color grade is set at the
-same time. If sign-in keeps failing, message an admin.
+Once you're approved, you'll get a welcome email naming the role you were
+approved with, and your next Google sign-in will let you straight in. Your
+color grade is set at the same time. If sign-in keeps failing, message an
+admin.
 
 ## Add to your home screen
 
