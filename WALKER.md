@@ -146,6 +146,11 @@ At the top of the page you'll see three buttons:
 - **Log PG** — logs playgroup attendance, with the same green-with-time
   treatment once logged.
 
+On a **Guest** or **Enrichment** account all three stay grayed out — those
+roles can read the roster but not record anything. A walk that's already
+logged still shows its green and its time, so you can see what's been done
+even though you can't change it.
+
 Tap an already-logged button to undo a mistake — a red-bordered
 warning confirms first, showing how long ago it was logged, before
 permanently clearing it. Walk 1 locks (can't be tapped) while Walk 2 is still
@@ -276,9 +281,9 @@ same grouping as [the Playgroup screen](#the-playgroup-screen), with a
 else. If nobody's currently reserved, it shows **"No dogs currently reserved
 for playgroup"** instead.
 
-Both WALK ORDER and PLAYGROUP are available to every role, including guests —
-since a guest account has no color of its own, it's treated as **Gold**
-for grouping/dimming purposes in either sort.
+Both WALK ORDER and PLAYGROUP are available to every role. An account that
+can't log walks — **Guest** and **Enrichment** — has no color of its own, so
+it's treated as **Gold** for grouping/dimming purposes in either sort.
 
 ## Filters
 
@@ -530,8 +535,9 @@ LOGGED YET TODAY**.
 
 Open **Settings** from the nav menu. Walker-facing options:
 
-- **WALKER PROFILE** — your color (read-only, set by an admin). Hidden
-  for **guest** accounts, which have no color of their own.
+- **WALKER PROFILE** — your color (read-only, set by an admin). Not shown
+  for accounts that can't log walks — **Guest** and **Enrichment** — which
+  have no color of their own. The rest of Settings is the same for everyone.
 - **APPEARANCE** — **Theme** (dark / light), **Font size**,
   **[Action buttons](#action-buttons)** (nav at top or bottom, for one-handed
   use), **[Menu long-press](#menu-long-press)** (a shortcut on the menu
