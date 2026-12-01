@@ -200,6 +200,13 @@ Dogs with playgroup notes get a collapsed **PLAYGROUP NOTES** section below
 **NOTES** — tap the title to open it. Inside is the dog's **Playstyle** and its
 dated playgroup notes.
 
+### Medical notes
+
+Dogs with a standing medical note get a collapsed **MEDICAL NOTES** section —
+tap the title to open it. Entries are dated and shown exactly as written, the
+same as **NOTES**. A dog with nothing recorded has no section at all, so an
+absent one means nothing to report rather than nothing checked.
+
 ### Tools
 
 At the bottom, a **TOOLS** section holds the dog's history and links out to
@@ -209,9 +216,7 @@ other systems:
   leaving the page (see [Activity History](#activity-history) above).
 - **Submit a Note for `<Dog>`** / **Submit a Medical Ticket** / **Submit a
   Kennel Ticket** — opens a form to report something about the dog or the
-  kennel. Each form comes prepopulated with available information. (A
-  behavior ticket isn't offered from a dog's page — file one from
-  [Resources](#resources).)
+  kennel. Each form comes prepopulated with available information.
 - **View on Pet Compass** / **View on Pet Harbor** — opens the dog's record in
   the county's own systems.
 - **Verify Kennel** — cross-checks the dog's kennel against Pet Compass and
@@ -454,10 +459,8 @@ The **Resources** screen (in the nav menu) has six sections:
   **WhatsApp New Volunteer Chat** link that opens the shelter's new-volunteer
   group chat in a new tab.
 - **Submissions** — **Submit a Note** / **Submit a Medical Ticket** / **Submit
-  a Behavior Ticket** / **Submit a Kennel Ticket**, blank: from here there's no
-  specific dog to pre-fill them with. All but the **behavior ticket** are also
-  on a dog's own Tools menu, pre-filled; a behavior ticket can only be filed
-  from here.
+  a Kennel Ticket**, blank: from here there's no specific dog to pre-fill them
+  with. The same three are on a dog's own Tools menu, pre-filled.
 - **Adopter Resources** — a QR code for the adoption info page. Tap it to
   open, or let an adopter scan it to share the info.
 - **Other** — **Pet Compass** / **Pet Harbor** links for looking up an
