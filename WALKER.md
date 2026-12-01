@@ -48,7 +48,10 @@ to do once you're in.
   buttons that record anything are greyed out.
 
 Pick the wrong one and it isn't permanent — an admin can change your role
-later.
+later. Two further roles, **Trainer** and **Admin**, are assigned by an admin
+rather than requested, so they aren't on the list. Trainers also get a
+**Pending Walkers** page in the nav menu, where walker registrations waiting
+for approval can be let in.
 
 Once an admin approves you, you'll get a welcome email naming the role you were
 approved with, and your next Google sign-in will let you straight in. An admin
@@ -145,6 +148,11 @@ At the top of the page you'll see three buttons:
   and shows the time it happened, e.g. **`8:47am`**.
 - **Log PG** — logs playgroup attendance, with the same green-with-time
   treatment once logged.
+
+On a **Guest** or **Enrichment** account all three stay grayed out — those
+roles can read the roster but not record anything. A walk that's already
+logged still shows its green and its time, so you can see what's been done
+even though you can't change it.
 
 Tap an already-logged button to undo a mistake — a red-bordered
 warning confirms first, showing how long ago it was logged, before
@@ -276,9 +284,9 @@ same grouping as [the Playgroup screen](#the-playgroup-screen), with a
 else. If nobody's currently reserved, it shows **"No dogs currently reserved
 for playgroup"** instead.
 
-Both WALK ORDER and PLAYGROUP are available to every role, including guests —
-since a guest account has no color of its own, it's treated as **Gold**
-for grouping/dimming purposes in either sort.
+Both WALK ORDER and PLAYGROUP are available to every role. An account that
+can't log walks — **Guest** and **Enrichment** — has no color of its own, so
+it's treated as **Gold** for grouping/dimming purposes in either sort.
 
 ## Filters
 
@@ -530,8 +538,9 @@ LOGGED YET TODAY**.
 
 Open **Settings** from the nav menu. Walker-facing options:
 
-- **WALKER PROFILE** — your color (read-only, set by an admin). Hidden
-  for **guest** accounts, which have no color of their own.
+- **WALKER PROFILE** — your color (read-only, set by an admin). Not shown
+  for accounts that can't log walks — **Guest** and **Enrichment** — which
+  have no color of their own. The rest of Settings is the same for everyone.
 - **APPEARANCE** — **Theme** (dark / light), **Font size**,
   **[Action buttons](#action-buttons)** (nav at top or bottom, for one-handed
   use), **[Menu long-press](#menu-long-press)** (a shortcut on the menu
