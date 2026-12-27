@@ -278,9 +278,9 @@ img { max-width: 100%; }
   <h2>Three steps, in order</h2>
   <p>WALK ORDER puts every dog through the same three steps. A later step only matters when two dogs come out the same on every earlier one.</p>
   <div class="q3">
-    <div class="q"><span class="n">1</span><h3>Find group</h3><p>Can you walk the dog? How much activity has it had today? How urgent are its checkboxes: high, medium or low? Every dog in an earlier group sits above every dog in a later one.</p></div>
+    <div class="q"><span class="n">1</span><h3>Find group</h3><p>Can you walk the dog? How much activity has it had today? How urgent are its checkboxes: high, medium or low? Every dog in an earlier group sits above every dog in a later one, except that <a href="#kennel-mates">kennel-mates stay together</a>.</p></div>
     <div class="q"><span class="n">2</span><h3>Order by color</h3><p>Inside a group, hardest dog color first. The toughest dog you can walk leads, so it gets walked while experienced walkers are on shift. Before a dog's first activity, Blue- and Gold- are bundled with Blue and Gold.</p></div>
-    <div class="q"><span class="n">3</span><h3>Set final order</h3><p>Among dogs in the same group, color and state: priority, potty, how long since its last activity, and amount of activity yesterday.</p></div>
+    <div class="q"><span class="n">3</span><h3>Set final order</h3><p>Among dogs in the same group, color and state: potty, priority, how long since its last activity, and amount of activity yesterday.</p></div>
   </div>
 </section>
 
@@ -376,7 +376,7 @@ img { max-width: 100%; }
 <section class="block" id="groups">
   <div class="eyebrow">Step 1 – Find group</div>
   <h2>Twelve groups, always in this order</h2>
-  <p>Each group is a set of states, split by whether you can walk the dog. Every dog lands in exactly one group, and every dog in a group sits above every dog in the next. A group with no dogs in it doesn't show.</p>
+  <p>Each group is a set of states, split by whether you can walk the dog. Every dog lands in exactly one group, and every dog in a group sits above every dog in the next, except that <a href="#kennel-mates">kennel-mates stay together</a>. A group with no dogs in it doesn't show.</p>
   <p>The States column lists which states are in the group and the order they go in. Within a group, dogs go by color first, then by this state order.</p>
 
   <div class="stable-wrap">
@@ -464,6 +464,9 @@ img { max-width: 100%; }
     </tbody>
   </table>
   </div>
+
+  <h3 id="kennel-mates">Kennel-mates stay together</h3>
+  <p>Dogs in the same kennel are listed one after the other, at the spot of whichever ranks higher. As long as they go out together, they stay together. If only one goes out, they separate until the other catches up.</p>
 </section>
 
 <!-- ============================================================ -->
