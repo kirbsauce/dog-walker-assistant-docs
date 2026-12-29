@@ -14,7 +14,8 @@ name: Doc drift scan
 #                             and would bill API credits instead.
 #   DOCS_BOT_TOKEN          — fine-grained PAT with access to all three DWA repos:
 #                               • Contents: Read  (docs, app, mcp)
-#                               • Issues:  Read and write  (docs)
+#                               • Issues:  Read and write  (docs, mcp — inventory
+#                                 issues go to the private mcp repo)
 #   RESEND_API_KEY          — optional; enables the failure-notification email
 #                             (same key as the backend's Render env). If missing,
 #                             the email step skips — the scan itself still runs.
