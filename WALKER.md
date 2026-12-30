@@ -274,8 +274,10 @@ above).
 The default **WALK ORDER** sort works in three steps: **find group** (dogs you
 can walk come first, then by how much activity a dog has had today and how
 urgent its checkboxes are), **order by color** (hardest color you can walk
-first), and **set final order** (potty, priority and yesterday's activity decide
-the rest). Dogs above your color fall to the bottom, dimmed.
+first; for dogs with no walk or playgroup yet today, Blue− counts the same as
+Blue, and Gold− the same as Gold), and **set final order** (potty, priority and
+yesterday's activity decide the rest). Dogs above your color fall to the bottom,
+dimmed.
 
 ![Screenshot: SORT BY overlay with WALK ORDER selected](images/walker-sort-overlay.png)
 
