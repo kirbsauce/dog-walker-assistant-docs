@@ -209,8 +209,8 @@ dated playgroup notes.
 
 ### Tools
 
-At the bottom, a **TOOLS** section holds the dog's history and links out to
-other systems:
+At the bottom, a **TOOLS** section holds the dog's history, links out to other
+systems, and has a few actions of its own:
 
 - **Activity History** — opens the dog's full note history in a popup, without
   leaving the page (see [Activity History](#activity-history) above).
@@ -221,6 +221,11 @@ other systems:
   the county's own systems.
 - **Verify Kennel** — cross-checks the dog's kennel against Pet Compass and
   flags it if they don't match.
+- **Reserve Back Yards for `<Dog>`** / **Release Back Yards** — only on highly
+  reactive dogs. **Reserve** asks for a time later today, then **Request**
+  notifies everyone to clear the back yards and parking lot by that time, with
+  your name on it. **Release** asks you to confirm, then lets everyone know the
+  yards are free again. Guest and Enrichment accounts don't see these.
 
 ## Colors
 
