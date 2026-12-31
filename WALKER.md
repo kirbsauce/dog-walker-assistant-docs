@@ -246,7 +246,7 @@ Your color (shown in **Settings → WALKER PROFILE**, set by an admin) is the
 your color. Dogs above your color appear dimmed and drop to the bottom of the
 list when a view-based sort like WALK ORDER is active.
 
-Dogs flagged for special handling always display as **Red**, regardless of
+Some dogs flagged for special handling display as **Red**, regardless of
 their usual color — treat these with the same caution as any other Red
 dog.
 
